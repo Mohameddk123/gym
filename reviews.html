@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Member Reviews – Iron Forge Gym</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="program-page.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">IRON<span>FORGE</span></a>
+      <div class="nav-links">
+        <a href="index.html#programs">Programs</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#trainers">Trainers</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="index.html#pricing" class="btn-join">Join Now</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <button class="overlay-close" id="overlayClose" aria-label="Close menu">&times;</button>
+  <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true">
+    <nav class="overlay-nav" role="navigation">
+      <a href="index.html#programs"  class="overlay-link">Programs</a>
+      <a href="index.html#pricing"   class="overlay-link">Pricing</a>
+      <a href="index.html#trainers"  class="overlay-link">Trainers</a>
+      <a href="reviews.html"         class="overlay-link">Reviews</a>
+      <a href="index.html#contact"   class="overlay-link">Contact</a>
+      <a href="index.html#pricing"   class="overlay-link overlay-join">Join Now</a>
+    </nav>
+  </div>
+
+  <!-- REVIEWS HERO -->
+  <section class="reviews-hero">
+    <div class="page-hero-overlay"></div>
+    <div class="reviews-hero-content">
+      <div class="page-hero-badge" style="animation:fadeUp 0.7s ease 0.1s both;">Member Reviews</div>
+      <h1>Real Results. <span>Real People.</span></h1>
+      <p>Over 5,000 members have transformed their lives at Iron Forge. Here's what they have to say.</p>
+    </div>
+  </section>
+
+  <!-- RATING SUMMARY -->
+  <div class="rating-summary">
+    <div class="container">
+      <div class="rating-summary-inner">
+        <div class="overall-score">
+          <strong>4.9</strong>
+          <span class="big-stars">★★★★★</span>
+          <span>Based on 5,000+ reviews</span>
+        </div>
+        <div class="rating-bars">
+          <div class="rating-bar-row">
+            <span>5 ★</span>
+            <div class="bar-track"><div class="bar-fill" style="width:88%"></div></div>
+            <span class="bar-count">88%</span>
+          </div>
+          <div class="rating-bar-row">
+            <span>4 ★</span>
+            <div class="bar-track"><div class="bar-fill" style="width:9%"></div></div>
+            <span class="bar-count">9%</span>
+          </div>
+          <div class="rating-bar-row">
+            <span>3 ★</span>
+            <div class="bar-track"><div class="bar-fill" style="width:2%"></div></div>
+            <span class="bar-count">2%</span>
+          </div>
+          <div class="rating-bar-row">
+            <span>2 ★</span>
+            <div class="bar-track"><div class="bar-fill" style="width:1%"></div></div>
+            <span class="bar-count">1%</span>
+          </div>
+          <div class="rating-bar-row">
+            <span>1 ★</span>
+            <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+            <span class="bar-count">0%</span>
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <a href="https://wa.me/905355798871?text=Hello%2C%20I%20want%20to%20join%20Iron%20Forge%20Gym%20after%20reading%20the%20reviews!" class="btn-wa" target="_blank" rel="noopener noreferrer" style="display:inline-flex;">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Join Now via WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ALL REVIEWS -->
+  <section class="section" id="reviews" style="background: var(--bg);">
+    <div class="container">
+
+      <!-- Filter Tabs -->
+      <div class="filter-bar fade-up">
+        <button class="filter-btn active" onclick="filterReviews('all', this)">All Reviews</button>
+        <button class="filter-btn" onclick="filterReviews('weight', this)">Weight Training</button>
+        <button class="filter-btn" onclick="filterReviews('cardio', this)">Cardio</button>
+        <button class="filter-btn" onclick="filterReviews('personal', this)">Personal Training</button>
+        <button class="filter-btn" onclick="filterReviews('crossfit', this)">CrossFit</button>
+        <button class="filter-btn" onclick="filterReviews('premium', this)">Premium Plan</button>
+      </div>
+
+      <!-- Reviews Grid -->
+      <div class="reviews-full-grid" id="reviewsGrid">
+
+        <!-- 1 -->
+        <div class="review-card-full fade-up d1" data-tag="weight">
+          <div class="review-top">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="David L." loading="lazy" />
+            <div class="review-top-info"><strong>David L.</strong><span class="member-since">Member since 2023</span></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-body-text">"Iron Forge completely changed my life. In just 6 months I lost 35 lbs and feel stronger than I ever have. The trainers are absolutely world-class and the programming is unlike anything I've experienced at other gyms."</p>
+          <span class="review-tag-pill">Weight Training</span>
+        </div>
+
+        <!-- 2 -->
+        <div class="review-card-full fade-up d2" data-tag="premium">
+          <div class="review-top">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Emma R." loading="lazy" />
+            <div class="review-top-info"><strong>Emma R.</strong><span class="member-since">Member since 2022</span></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-body-text">"The Premium membership is worth every single penny. My dedicated coach knows my body better than I do at this point. The custom meal plans alone have transformed how I feel every single day — I have energy I haven't had in a decade."</p>
+          <span class="review-tag-pill">Premium Plan</span>
+        </div>
+
+        <!-- 3 -->
+        <div class="review-card-full fade-up d3" data-tag="crossfit">
+          <div class="review-top">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Chris M." loading="lazy" />
+            <div class="review-top-info"><strong>Chris M.</strong><span class="member-since">Member since 2024</span></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-body-text">"Best gym I've ever set foot in. The CrossFit classes run by Sofia are absolutely brutal in the best way possible. The community here keeps you coming back even on days you want to skip — I've never been this fit in my entire life."</p>
+          <span class="review-tag-pill">CrossFit</span>
+        </div>
+
+        <!-- 4 -->
+        <div class="review-card-full fade-up d1" data-tag="personal">
+          <div class="review-top">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt="Sarah K." loading="lazy" />
+            <div class="review-top-info"><strong>Sarah K.</strong><span class="member-since">Member since 2023</span></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-body-text">"Marcus transformed my entire physique in 8 months. I came in never having touched a barbell — I now deadlift 200 lbs. His patience and attention to form in the early stages set me up to train hard without injury. I can't imagine training anywhere else."</p>
+          <span class="review-tag-pill">Personal Training</span>
+        </div>
+
+        <!-- 5 -->
+        <div class="review-card-full fade-up d2" data-tag="cardio">
+          <div class="review-top">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=80" alt="James T." loading="lazy" />
+            <div class="review-top-info"><strong>James T.</strong><span class="member-since">Member since 2023</span></div>
+          </div>
+          <div class="review-stars">★★★★☆</div>
+          <p class="review-body-text">"The cardio program here is leagues above what you get at regular gyms. Heart rate zone training made a huge difference to how I approach cardio — I stopped guessing and started seeing actual results. Lost 22 lbs in 3 months."</p>
+          <span class="review-tag-pill">Cardio</span>
+        </div>
+
+        <!-- 6 -->
+        <div class="review-card-full fade-up d3" data-tag="cardio">
+          <div class="review-top">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80" alt="Lisa M." loading="lazy" />
+            <div class="review-top-info"><strong>Lisa M.</strong><span class="member-since">Member since 2024</span></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-body-text">"I've lost 25 pounds in 4 months and I genuinely enjoy every single session — something I never thought I'd say about cardio. The HIIT classes are challenging but the coaches make sure everyone is going at the right intensity. Game changer."</p>
+          <span class="review-tag-pill">Cardio</span>
+        </div>
+
+        <!-- 7 -->
+        <div class="review-card-full fade-up d1" data-tag="crossfit">
+          <div class="review-top">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Ryan H." loading="lazy" />
+            <div class="review-top-info"><strong>Ryan H.</strong><span class="member-since">Member since 2022</span></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-body-text">"The CrossFit community at Iron Forge is unlike any gym I've been to in 10 years of training. Sofia runs a tight ship — the coaching is elite, the programming is smart, and the atmosphere makes you want to show up every day. I've competed in the Open twice since joining."</p>
+          <span class="review-tag-pill">CrossFit</span>
+        </div>
+
+        <!-- 8 -->
+        <div class="review-card-full fade-up d2" data-tag="personal">
+          <div class="review-top">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&q=80" alt="Maya P." loading="lazy" />
+            <div class="review-top-info"><strong>Maya P.</strong><span class="member-since">Member since 2023</span></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-body-text">"James Carter is honestly a life changer. I came in knowing nothing about nutrition and he simplified everything in a way that actually made sense. No fad diets, no starvation — just a real plan that I can follow without hating my life. Down 40 lbs in 7 months."</p>
+          <span class="review-tag-pill">Personal Training</span>
+        </div>
+
+        <!-- 9 -->
+        <div class="review-card-full fade-up d3" data-tag="weight">
+          <div class="review-top">
+            <img src="https://images.unsplash.com/photo-1564564321837-a57b7070ac4f?w=100&q=80" alt="Tom B." loading="lazy" />
+            <div class="review-top-info"><strong>Tom B.</strong><span class="member-since">Member since 2022</span></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-body-text">"My deadlift went from 180 lbs to 365 lbs in 8 months with Marcus's programming. I've trained at 6 different gyms over the years — Iron Forge is in a completely different league. The equipment is pristine, the coaching is elite, and the culture is serious."</p>
+          <span class="review-tag-pill">Weight Training</span>
+        </div>
+
+        <!-- 10 -->
+        <div class="review-card-full fade-up d1" data-tag="personal">
+          <div class="review-top">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Anna S." loading="lazy" />
+            <div class="review-top-info"><strong>Anna S.</strong><span class="member-since">Member since 2023</span></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-body-text">"Working with Sofia was the best fitness decision I've ever made. She builds real confidence in her clients — I went from being embarrassed to even try a pull-up to doing 12 unbroken reps in 5 months. Her energy in every session is contagious."</p>
+          <span class="review-tag-pill">Personal Training</span>
+        </div>
+
+        <!-- 11 -->
+        <div class="review-card-full fade-up d2" data-tag="premium">
+          <div class="review-top">
+            <img src="https://images.unsplash.com/photo-1463453091185-61582044d556?w=100&q=80" alt="Mike D." loading="lazy" />
+            <div class="review-top-info"><strong>Mike D.</strong><span class="member-since">Member since 2022</span></div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-body-text">"I've been on the Premium plan for 18 months and I genuinely cannot imagine life without it now. The unlimited PT, physio access, and custom nutrition have built a body I didn't think was possible in my 40s. Worth every single dollar — no question."</p>
+          <span class="review-tag-pill">Premium Plan</span>
+        </div>
+
+        <!-- 12 -->
+        <div class="review-card-full fade-up d3" data-tag="cardio">
+          <div class="review-top">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=100&q=80" alt="Kelly R." loading="lazy" />
+            <div class="review-top-info"><strong>Kelly R.</strong><span class="member-since">Member since 2024</span></div>
+          </div>
+          <div class="review-stars">★★★★☆</div>
+          <p class="review-body-text">"The HIIT classes are exactly what I needed to break through my plateau. I'd been doing the same cardio routine for years with zero progress — after just 6 weeks of Iron Forge cardio programming, I dropped a dress size and my resting heart rate dropped 12 bpm."</p>
+          <span class="review-tag-pill">Cardio</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-inner fade-up">
+        <h2>Ready to Write Your Own Success Story?</h2>
+        <p>Join over 5,000 members who have transformed their lives at Iron Forge. Your results are waiting.</p>
+        <div class="cta-btns">
+          <a href="index.html#pricing" class="btn btn-white">View Membership Plans</a>
+          <a href="https://wa.me/905355798871?text=Hello%2C%20I%20read%20the%20Iron%20Forge%20reviews%20and%20I'd%20like%20to%20join!" class="btn-wa-cta" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Join via WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">IRON<span>FORGE</span></a>
+          <p>Forge your strength. Build your legacy. Join a community that never settles for average.</p>
+          <div class="socials">
+            <a href="#" class="soc" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" class="soc" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="#" class="soc" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+            <a href="#" class="soc" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Plans</h4>
+          <ul>
+            <li><a href="basic-plan.html">Basic — $29/mo</a></li>
+            <li><a href="standard-plan.html">Standard — $59/mo</a></li>
+            <li><a href="premium-plan.html">Premium — $99/mo</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="weight-training.html">Weight Training</a></li>
+            <li><a href="cardio.html">Cardio</a></li>
+            <li><a href="personal-training.html">Personal Training</a></li>
+            <li><a href="crossfit.html">CrossFit</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+905355798871">+90 535 579 8871</a></li>
+            <li><a href="mailto:info@ironforge.com">info@ironforge.com</a></li>
+            <li><a href="#">123 Iron Street, NY</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 IronForge Gym. All rights reserved.</p>
+        <div class="footer-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Filter reviews by category
+    function filterReviews(tag, btn) {
+      // Update active button
+      document.querySelectorAll('.filter-btn').forEach(function(b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+
+      // Show/hide cards
+      document.querySelectorAll('.review-card-full').forEach(function(card) {
+        if (tag === 'all' || card.dataset.tag === tag) {
+          card.style.display = '';
+          // Re-trigger animation
+          card.classList.remove('visible');
+          setTimeout(function() { card.classList.add('visible'); }, 50);
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRON FORGE GYM – Transform Your Body</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">IRON<span>FORGE</span></a>
+      <div class="nav-links">
+        <a href="#programs">Programs</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="#pricing" class="btn-join">Join Now</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Close button lives OUTSIDE the overlay so nothing inside can block it -->
+  <button class="overlay-close" id="overlayClose" aria-label="Close menu">&times;</button>
+
+  <!-- ===================== MOBILE OVERLAY ===================== -->
+  <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true">
+    <nav class="overlay-nav" role="navigation">
+      <a href="#programs" class="overlay-link">Programs</a>
+      <a href="#pricing"  class="overlay-link">Pricing</a>
+      <a href="#trainers" class="overlay-link">Trainers</a>
+      <a href="#testimonials" class="overlay-link">Reviews</a>
+      <a href="#contact"  class="overlay-link">Contact</a>
+      <a href="#pricing"  class="overlay-link overlay-join">Join Now</a>
+    </nav>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-badge">Premium Fitness Club</span>
+      <h1 class="hero-title">Transform<br>Your <span>Body</span></h1>
+      <p class="hero-subtitle">Push beyond limits. Build the physique you've always wanted with elite coaching, world-class equipment, and an unbeatable community.</p>
+      <div class="hero-btns">
+        <a href="#pricing"  class="btn btn-primary">Join Now</a>
+        <a href="#programs" class="btn btn-ghost">View Programs</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">5K+</span><span class="stat-lbl">Members</span></div>
+        <div class="stat"><span class="stat-num">15+</span><span class="stat-lbl">Elite Trainers</span></div>
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-lbl">Programs</span></div>
+      </div>
+    </div>
+    <div class="scroll-hint"><span></span></div>
+  </section>
+
+  <!-- ===================== PROGRAMS ===================== -->
+  <section class="section programs" id="programs">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="badge">What We Offer</span>
+        <h2>Our <span>Programs</span></h2>
+        <p>Tailored fitness programs designed to help you reach your goals faster than ever before.</p>
+      </div>
+      <div class="programs-grid">
+
+        <div class="prog-card fade-up d1">
+          <div class="prog-img">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=700&q=80" alt="Weight Training" loading="lazy" />
+          </div>
+          <div class="prog-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 5v14M18 5v14M2 9h4M18 9h4M2 15h4M18 15h4"/></svg>
+          </div>
+          <h3>Weight Training</h3>
+          <p>Build serious muscle and strength with structured lifting programs guided by certified coaches.</p>
+          <a href="weight-training.html" class="prog-link">Learn More →</a>
+        </div>
+
+        <div class="prog-card fade-up d2">
+          <div class="prog-img">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=700&q=80" alt="Cardio" loading="lazy" />
+          </div>
+          <div class="prog-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3>Cardio Training</h3>
+          <p>Boost endurance, burn fat, and improve cardiovascular health with high-energy cardio sessions.</p>
+          <a href="cardio.html" class="prog-link">Learn More →</a>
+        </div>
+
+        <div class="prog-card fade-up d3">
+          <div class="prog-img">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=700&q=80" alt="Personal Training" loading="lazy" />
+          </div>
+          <div class="prog-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          </div>
+          <h3>Personal Training</h3>
+          <p>1-on-1 attention from elite trainers with fully customized plans built around your goals.</p>
+          <a href="personal-training.html" class="prog-link">Learn More →</a>
+        </div>
+
+        <div class="prog-card fade-up d4">
+          <div class="prog-img">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=700&q=80" alt="CrossFit" loading="lazy" />
+          </div>
+          <div class="prog-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+          </div>
+          <h3>CrossFit</h3>
+          <p>Challenge yourself with high-intensity functional movements that build total-body fitness.</p>
+          <a href="crossfit.html" class="prog-link">Learn More →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRICING ===================== -->
+  <section class="section pricing" id="pricing">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="badge">Membership Plans</span>
+        <h2>Choose Your <span>Plan</span></h2>
+        <p>Flexible memberships to suit every lifestyle. No hidden fees, no contracts.</p>
+      </div>
+      <div class="pricing-grid">
+
+        <!-- Basic -->
+        <div class="price-card fade-up d1">
+          <div class="price-top">
+            <span class="plan-name">Basic</span>
+            <div class="plan-price"><sup>$</sup><strong>29</strong><sub>/mo</sub></div>
+          </div>
+          <ul class="plan-feats">
+            <li class="yes">Access to gym floor</li>
+            <li class="yes">Locker room access</li>
+            <li class="yes">Basic equipment use</li>
+            <li class="yes">2 group classes/week</li>
+            <li class="no">Personal trainer</li>
+            <li class="no">Nutrition coaching</li>
+            <li class="no">24/7 access</li>
+          </ul>
+          <a href="basic-plan.html" class="btn btn-outline">Get Started</a>
+        </div>
+
+        <!-- Standard (featured) -->
+        <div class="price-card featured fade-up d2">
+          <div class="feat-badge">Most Popular</div>
+          <div class="price-top">
+            <span class="plan-name">Standard</span>
+            <div class="plan-price"><sup>$</sup><strong>59</strong><sub>/mo</sub></div>
+          </div>
+          <ul class="plan-feats">
+            <li class="yes">All Basic features</li>
+            <li class="yes">Unlimited group classes</li>
+            <li class="yes">2 PT sessions/month</li>
+            <li class="yes">Nutrition guidance</li>
+            <li class="yes">24/7 gym access</li>
+            <li class="yes">Sauna &amp; spa access</li>
+            <li class="no">VIP coaching program</li>
+          </ul>
+          <a href="standard-plan.html" class="btn btn-primary">Get Started</a>
+        </div>
+
+        <!-- Premium -->
+        <div class="price-card fade-up d3">
+          <div class="price-top">
+            <span class="plan-name">Premium</span>
+            <div class="plan-price"><sup>$</sup><strong>99</strong><sub>/mo</sub></div>
+          </div>
+          <ul class="plan-feats">
+            <li class="yes">All Standard features</li>
+            <li class="yes">Unlimited PT sessions</li>
+            <li class="yes">VIP coaching program</li>
+            <li class="yes">Custom meal plans</li>
+            <li class="yes">Priority booking</li>
+            <li class="yes">Guest passes (2/mo)</li>
+            <li class="yes">Recovery &amp; physio</li>
+          </ul>
+          <a href="premium-plan.html" class="btn btn-outline">Get Started</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TRAINERS ===================== -->
+  <section class="section trainers" id="trainers">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="badge">Our Team</span>
+        <h2>Meet The <span>Trainers</span></h2>
+        <p>World-class coaches dedicated to pushing you to your full potential every single day.</p>
+      </div>
+      <div class="trainers-grid">
+
+        <div class="trainer-card fade-up d1">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=600&q=80" alt="Marcus Reid" loading="lazy" />
+            <div class="trainer-hover">
+              <div class="t-social">
+                <a href="#" aria-label="Instagram">IN</a>
+                <a href="#" aria-label="Twitter">TW</a>
+              </div>
+            </div>
+          </div>
+          <div class="trainer-body">
+            <h3>Marcus Reid</h3>
+            <span class="specialty">Strength &amp; Conditioning</span>
+            <p>10+ years of elite coaching. Former national powerlifting champion turned performance coach.</p>
+            <a href="trainer1.html" class="prog-link">View Profile →</a>
+          </div>
+        </div>
+
+        <div class="trainer-card fade-up d2">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=600&q=80" alt="Sofia Martinez" loading="lazy" />
+            <div class="trainer-hover">
+              <div class="t-social">
+                <a href="#" aria-label="Instagram">IN</a>
+                <a href="#" aria-label="Twitter">TW</a>
+              </div>
+            </div>
+          </div>
+          <div class="trainer-body">
+            <h3>Sofia Martinez</h3>
+            <span class="specialty">CrossFit &amp; HIIT</span>
+            <p>CrossFit Level 3 trainer with a passion for high-performance functional fitness and nutrition.</p>
+            <a href="trainer2.html" class="prog-link">View Profile →</a>
+          </div>
+        </div>
+
+        <div class="trainer-card fade-up d3">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&q=80" alt="James Carter" loading="lazy" />
+            <div class="trainer-hover">
+              <div class="t-social">
+                <a href="#" aria-label="Instagram">IN</a>
+                <a href="#" aria-label="Twitter">TW</a>
+              </div>
+            </div>
+          </div>
+          <div class="trainer-body">
+            <h3>James Carter</h3>
+            <span class="specialty">Nutrition &amp; Fat Loss</span>
+            <p>Certified nutritionist and body transformation specialist with 500+ documented success stories.</p>
+            <a href="trainer3.html" class="prog-link">View Profile →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BEFORE / AFTER ===================== -->
+  <section class="section transformations" id="transformations">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="badge">Real Results</span>
+        <h2>Before &amp; <span>After</span></h2>
+        <p>Real transformations from real members. Your results are waiting for you.</p>
+      </div>
+      <div class="trans-grid">
+
+        <div class="trans-card fade-up d1">
+          <div class="trans-imgs">
+            <div class="t-img"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=450&q=80" alt="Before" loading="lazy" /><span class="lbl">Before</span></div>
+            <div class="divider"></div>
+            <div class="t-img"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=450&q=80" alt="After"  loading="lazy" /><span class="lbl after">After</span></div>
+          </div>
+          <div class="trans-body"><h4>Alex T. — Lost 30 lbs</h4><span>6 months · Strength Program</span></div>
+        </div>
+
+        <div class="trans-card fade-up d2">
+          <div class="trans-imgs">
+            <div class="t-img"><img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=450&q=80" alt="Before" loading="lazy" /><span class="lbl">Before</span></div>
+            <div class="divider"></div>
+            <div class="t-img"><img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=450&q=80" alt="After"  loading="lazy" /><span class="lbl after">After</span></div>
+          </div>
+          <div class="trans-body"><h4>Sarah M. — Gained 15 lbs muscle</h4><span>8 months · Personal Training</span></div>
+        </div>
+
+        <div class="trans-card fade-up d3">
+          <div class="trans-imgs">
+            <div class="t-img"><img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=450&q=80" alt="Before" loading="lazy" /><span class="lbl">Before</span></div>
+            <div class="divider"></div>
+            <div class="t-img"><img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=450&q=80" alt="After"  loading="lazy" /><span class="lbl after">After</span></div>
+          </div>
+          <div class="trans-body"><h4>Mike J. — Full Body Recomp</h4><span>12 months · CrossFit Program</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="badge">Client Reviews</span>
+        <h2>What Members <span>Say</span></h2>
+        <p>Thousands of members have transformed their lives at Iron Forge.</p>
+      </div>
+      <div class="testi-grid">
+
+        <div class="testi-card fade-up d1">
+          <div class="stars">★★★★★</div>
+          <p>"Iron Forge completely changed my life. In just 6 months I lost 35 lbs and feel stronger than I ever have. The trainers are absolutely world-class."</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="David L." loading="lazy" />
+            <div><strong>David L.</strong><span>Member since 2023</span></div>
+          </div>
+        </div>
+
+        <div class="testi-card fade-up d2">
+          <div class="stars">★★★★★</div>
+          <p>"The premium membership is worth every penny. The coaches actually care about your progress and the facilities are absolutely top-tier. Nothing compares."</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Emma R." loading="lazy" />
+            <div><strong>Emma R.</strong><span>Member since 2022</span></div>
+          </div>
+        </div>
+
+        <div class="testi-card fade-up d3">
+          <div class="stars">★★★★★</div>
+          <p>"Best gym I've ever been to. The CrossFit classes are intense and the community keeps you coming back. I've never been this fit in my entire life."</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Chris M." loading="lazy" />
+            <div><strong>Chris M.</strong><span>Member since 2024</span></div>
+          </div>
+        </div>
+
+      </div>
+      <div class="section-footer fade-up">
+        <a href="reviews.html" class="btn btn-primary">See All Reviews →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="badge">Get In Touch</span>
+        <h2>Contact <span>Us</span></h2>
+        <p>Ready to start your transformation? Reach out and we'll help you get started today.</p>
+      </div>
+      <div class="contact-grid">
+
+        <div class="contact-info fade-up d1">
+          <div class="c-item">
+            <div class="c-icon">📍</div>
+            <div><h4>Our Location</h4><p>123 Iron Street, Fitness District<br>New York, NY 10001</p></div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon">📞</div>
+            <div><h4>Phone</h4><p><a href="tel:+905355798871">+1 (212) 555-1234</a></p></div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon">🕐</div>
+            <div><h4>Hours</h4><p>Mon–Fri: 5am – 11pm<br>Sat–Sun: 6am – 10pm</p></div>
+          </div>
+          <a href="https://wa.me/905355798871?text=Hello%2C%20I%20want%20to%20get%20in%20touch%20with%20Iron%20Forge%20Gym." class="btn-wa" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-form fade-up d2">
+          <form id="contactForm" novalidate>
+            <div class="f-group">
+              <input id="cName" type="text" placeholder="Your Name" required autocomplete="name" />
+            </div>
+            <div class="f-group">
+              <input id="cPhone" type="tel" placeholder="Your Phone Number" required autocomplete="tel" />
+            </div>
+            <div class="f-group">
+              <select id="cProgram">
+                <option value="" disabled selected>Select a Program</option>
+                <option>Weight Training</option>
+                <option>Cardio</option>
+                <option>Personal Training</option>
+                <option>CrossFit</option>
+              </select>
+            </div>
+            <div class="f-group">
+              <textarea id="cMessage" placeholder="Your Message" rows="5"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message via WhatsApp</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">IRON<span>FORGE</span></a>
+          <p>Forge your strength. Build your legacy. Join a community that never settles for average.</p>
+          <div class="socials">
+            <a href="#" class="soc" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="soc" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" class="soc" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+            </a>
+            <a href="#" class="soc" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#">Weight Training</a></li>
+            <li><a href="#">Cardio</a></li>
+            <li><a href="#">Personal Training</a></li>
+            <li><a href="#">CrossFit</a></li>
+            <li><a href="#">Nutrition</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+905355798871">+1 (212) 555-1234</a></li>
+            <li><a href="mailto:info@ironforge.com">info@ironforge.com</a></li>
+            <li><a href="#">123 Iron Street, NY</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 IronForge Gym. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

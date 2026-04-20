@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Plan – Iron Forge Gym</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="program-page.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">IRON<span>FORGE</span></a>
+      <div class="nav-links">
+        <a href="index.html#programs">Programs</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#trainers">Trainers</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="#register" class="btn-join">Join VIP</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <button class="overlay-close" id="overlayClose" aria-label="Close menu">&times;</button>
+  <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true">
+    <nav class="overlay-nav" role="navigation">
+      <a href="index.html#programs"  class="overlay-link">Programs</a>
+      <a href="index.html#pricing"   class="overlay-link">Pricing</a>
+      <a href="index.html#trainers"  class="overlay-link">Trainers</a>
+      <a href="reviews.html"         class="overlay-link">Reviews</a>
+      <a href="index.html#contact"   class="overlay-link">Contact</a>
+      <a href="#register"            class="overlay-link overlay-join">Join VIP</a>
+    </nav>
+  </div>
+
+  <!-- HERO -->
+  <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=1920&q=80');">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a><span class="sep">/</span>
+        <a href="index.html#pricing">Plans</a><span class="sep">/</span>
+        <span>Premium Plan</span>
+      </div>
+      <div class="page-hero-badge">VIP Elite Membership 👑</div>
+      <h1>Premium <span>Plan</span></h1>
+      <p class="page-hero-sub">The ultimate Iron Forge experience. Unlimited personal training, custom nutrition, physio, and VIP access — everything, without compromise.</p>
+      <div class="hero-price-tag"><sup>$</sup><strong>99</strong><sub>/month</sub></div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="container">
+      <div class="stats-bar-inner">
+        <div class="sbar-item"><strong>$99</strong><span>Per Month</span></div>
+        <div class="sbar-item"><strong>Unlimited</strong><span>PT Sessions</span></div>
+        <div class="sbar-item"><strong>Custom</strong><span>Meal Plans</span></div>
+        <div class="sbar-item"><strong>VIP</strong><span>Priority Access</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PLAN DETAILS -->
+  <section class="section plan-detail-section" id="details">
+    <div class="container">
+      <div class="plan-detail-grid">
+
+        <div class="plan-detail-col fade-up">
+          <span class="badge">What's Included</span>
+          <h2>No Limits. <span>No Compromises.</span></h2>
+          <p>The Premium Plan is for members who refuse to leave anything on the table. You get an elite coach assigned to you personally — someone who knows your body, your goals, and your schedule — and who is fully invested in your transformation.</p>
+          <p>Custom meal plans, unlimited PT sessions, physio and recovery support, guest passes for friends and family, and first-priority booking for every class and facility. This is what it means to train without limits.</p>
+          <a href="#register" class="btn btn-primary" style="margin-top:8px;">Claim VIP Spot</a>
+        </div>
+
+        <div class="fade-up d2">
+          <ul class="includes-list">
+            <li>
+              <div class="inc-dot"></div>
+              <div class="inc-text"><strong>Unlimited Personal Training Sessions</strong><span>Train 1-on-1 with your dedicated elite coach as many times per week as you want.</span></div>
+            </li>
+            <li>
+              <div class="inc-dot"></div>
+              <div class="inc-text"><strong>VIP Coaching Program</strong><span>A fully customized 3-month program built around your goals, body composition, and lifestyle.</span></div>
+            </li>
+            <li>
+              <div class="inc-dot"></div>
+              <div class="inc-text"><strong>Custom Meal Plans</strong><span>Weekly meal plans designed by our in-house nutritionist, updated based on your progress.</span></div>
+            </li>
+            <li>
+              <div class="inc-dot"></div>
+              <div class="inc-text"><strong>Priority Booking &amp; VIP Access</strong><span>First access to all classes, equipment, sauna, and facilities. No queuing, ever.</span></div>
+            </li>
+            <li>
+              <div class="inc-dot"></div>
+              <div class="inc-text"><strong>2 Guest Passes Per Month</strong><span>Bring a friend or family member to train with you — complimentary every month.</span></div>
+            </li>
+            <li>
+              <div class="inc-dot"></div>
+              <div class="inc-text"><strong>Recovery &amp; Physiotherapy</strong><span>Monthly physio sessions for injury prevention, mobility work, and accelerated recovery.</span></div>
+            </li>
+            <li>
+              <div class="inc-dot"></div>
+              <div class="inc-text"><strong>Weekly Body Composition Scans</strong><span>Track every pound of muscle gain and fat loss with weekly InBody scans included.</span></div>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="section benefits" id="who">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="badge">Why Premium?</span>
+        <h2>The Best Investment in <span>Your Body</span></h2>
+        <p>Premium members see results 3x faster than standard gym-goers. Here's why.</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card fade-up d1">
+          <div class="benefit-icon">👑</div>
+          <h4>Dedicated Elite Coach</h4>
+          <p>You're not just assigned a trainer — you get an elite coach who is 100% focused on your transformation and accountable for your results.</p>
+        </div>
+        <div class="benefit-card fade-up d2">
+          <div class="benefit-icon">🥗</div>
+          <h4>Nutrition That Matches Your Training</h4>
+          <p>Custom meal plans updated weekly based on your biometrics ensure your diet amplifies every workout instead of fighting against it.</p>
+        </div>
+        <div class="benefit-card fade-up d3">
+          <div class="benefit-icon">🔬</div>
+          <h4>Data-Driven Progress</h4>
+          <p>Weekly body composition scans, strength testing, and performance metrics give you an undeniable, quantified record of your progress.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTER + WHATSAPP -->
+  <section class="section reg-section" id="register">
+    <div class="container">
+      <div class="reg-grid">
+
+        <div class="reg-info fade-up">
+          <span class="badge">Claim Your VIP Spot</span>
+          <h2>Join the Premium <span>Plan</span></h2>
+          <p>Premium spots are limited to ensure every member gets elite attention. Fill in your details and our head coach will personally call you within 2 hours to discuss your goals and create your custom plan.</p>
+
+          <div class="plan-contact-items">
+            <div class="plan-contact-item">
+              <div class="ci-icon">📞</div>
+              <div><a href="tel:+905355798871">+90 535 579 8871</a></div>
+            </div>
+            <div class="plan-contact-item">
+              <div class="ci-icon">👑</div>
+              <div>VIP response within 2 hours</div>
+            </div>
+            <div class="plan-contact-item">
+              <div class="ci-icon">🕐</div>
+              <div>Priority scheduling — your time, your terms</div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/905355798871?text=Hello%2C%20I'm%20interested%20in%20the%20Premium%20VIP%20Plan%20at%20Iron%20Forge%20Gym%20(%2499%2Fmo).%20I'd%20like%20to%20discuss%20my%20goals%20with%20a%20head%20coach." class="btn-wa" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Contact VIP Concierge via WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-form fade-up d2">
+          <form id="regForm">
+            <div class="f-group">
+              <input id="ppName" type="text" placeholder="Your Full Name" required autocomplete="name" />
+            </div>
+            <div class="f-group">
+              <input id="ppPhone" type="tel" placeholder="Phone Number" required autocomplete="tel" />
+            </div>
+            <div class="f-group">
+              <select id="ppGoal">
+                <option value="" disabled selected>Training Goal</option>
+                <option>Build Muscle &amp; Strength</option>
+                <option>Fat Loss &amp; Body Recomposition</option>
+                <option>Athletic Performance</option>
+                <option>General Health &amp; Fitness</option>
+                <option>Competition Prep</option>
+              </select>
+            </div>
+            <div class="f-group">
+              <select id="ppLevel">
+                <option value="" disabled selected>Fitness Level</option>
+                <option>Complete Beginner</option>
+                <option>Some Experience (6m–2yr)</option>
+                <option>Intermediate (2–5 years)</option>
+                <option>Advanced (5+ years)</option>
+              </select>
+            </div>
+            <div class="f-group">
+              <textarea id="ppMessage" placeholder="Tell us about your goals and any relevant fitness history..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Join Now — Premium VIP $99/mo</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-inner fade-up">
+        <h2>Limited VIP Spots Available</h2>
+        <p>We limit Premium memberships to maintain the highest coach-to-member ratio. Claim your spot before it's taken.</p>
+        <div class="cta-btns">
+          <a href="https://wa.me/905355798871?text=Hello%2C%20I%20want%20to%20claim%20a%20Premium%20VIP%20spot%20at%20Iron%20Forge%20Gym." class="btn btn-white" target="_blank" rel="noopener noreferrer">Claim My VIP Spot Now</a>
+          <a href="standard-plan.html" class="btn-wa-cta">View Standard Plan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">IRON<span>FORGE</span></a>
+          <p>Forge your strength. Build your legacy. Join a community that never settles for average.</p>
+          <div class="socials">
+            <a href="#" class="soc" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" class="soc" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="#" class="soc" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+            <a href="#" class="soc" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Plans</h4>
+          <ul>
+            <li><a href="basic-plan.html">Basic — $29/mo</a></li>
+            <li><a href="standard-plan.html">Standard — $59/mo</a></li>
+            <li><a href="premium-plan.html">Premium — $99/mo</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="weight-training.html">Weight Training</a></li>
+            <li><a href="cardio.html">Cardio</a></li>
+            <li><a href="personal-training.html">Personal Training</a></li>
+            <li><a href="crossfit.html">CrossFit</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+905355798871">+90 535 579 8871</a></li>
+            <li><a href="mailto:info@ironforge.com">info@ironforge.com</a></li>
+            <li><a href="#">123 Iron Street, NY</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 IronForge Gym. All rights reserved.</p>
+        <div class="footer-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('regForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      var name    = document.getElementById('ppName').value.trim();
+      var phone   = document.getElementById('ppPhone').value.trim();
+      var goal    = document.getElementById('ppGoal').value;
+      var level   = document.getElementById('ppLevel').value;
+      var message = document.getElementById('ppMessage').value.trim();
+
+      if (!name)  { document.getElementById('ppName').focus();  return; }
+      if (!phone) { document.getElementById('ppPhone').focus(); return; }
+
+      var text = 'Hello, my name is ' + name
+               + ', phone: ' + phone
+               + ', goal: '  + (goal    || 'not specified')
+               + ', level: ' + (level   || 'not specified')
+               + (message ? ', message: ' + message : '')
+               + '. I am interested in the Premium VIP Plan ($99/mo) at Iron Forge Gym.';
+
+      var url = 'https://wa.me/905355798871?text=' + encodeURIComponent(text);
+      var btn = this.querySelector('button[type="submit"]');
+      var orig = btn.textContent;
+      btn.textContent = 'Opening WhatsApp...';
+      btn.style.background = '#25D366';
+      btn.disabled = true;
+      setTimeout(function() {
+        window.open(url, '_blank', 'noopener,noreferrer');
+        btn.textContent = orig;
+        btn.style.background = '';
+        btn.disabled = false;
+      }, 600);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1043 @@
+/* ============================================================
+   IRON FORGE GYM  |  program-page.css
+   Shared styles for individual program detail pages.
+   Always loaded AFTER styles.css so variables are available.
+   ============================================================ */
+
+/* ============================================================
+   PAGE HERO  (shorter than the main 100vh hero)
+   ============================================================ */
+.page-hero {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  min-height: 500px;
+  display: flex;
+  align-items: flex-end;
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+  overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+  .page-hero { background-attachment: fixed; }
+}
+
+.page-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(15,15,15,1)   0%,
+    rgba(15,15,15,0.6) 45%,
+    rgba(15,15,15,0.2) 100%
+  );
+}
+
+.page-hero-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px 60px;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  font-family: var(--fHead);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--subtle);
+}
+.breadcrumb a {
+  color: var(--accent);
+  transition: color 0.25s;
+}
+.breadcrumb a:hover { color: var(--white); }
+.breadcrumb .sep { color: rgba(255,255,255,0.25); }
+
+/* Hero badge */
+.page-hero-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 50px;
+  background: rgba(255,60,0,0.18);
+  border: 1px solid rgba(255,60,0,0.4);
+  color: var(--accent);
+  font-family: var(--fHead);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.1s forwards;
+}
+
+.page-hero h1 {
+  font-family: var(--fHead);
+  font-size: clamp(2.4rem, 7vw, 5.5rem);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -2px;
+  margin-bottom: 16px;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.25s forwards;
+}
+.page-hero h1 span { color: var(--accent); }
+
+.page-hero-sub {
+  color: var(--subtle);
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  max-width: 560px;
+  line-height: 1.8;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.4s forwards;
+}
+
+/* ============================================================
+   STATS BAR  (accent strip under the hero)
+   ============================================================ */
+.stats-bar {
+  background: var(--accent);
+  padding: 26px 0;
+}
+.stats-bar-inner {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.sbar-item { text-align: center; }
+.sbar-item strong {
+  display: block;
+  font-family: var(--fHead);
+  font-size: clamp(1.4rem, 4vw, 2.2rem);
+  font-weight: 900;
+  color: var(--white);
+  line-height: 1;
+}
+.sbar-item span {
+  display: block;
+  font-family: var(--fHead);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.8);
+  margin-top: 4px;
+}
+
+/* ============================================================
+   OVERVIEW SECTION  (description + side image)
+   ============================================================ */
+.overview { background: var(--bg); }
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.overview-text .badge { display: inline-block; margin-bottom: 14px; }
+
+.overview-text h2 {
+  font-family: var(--fHead);
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 900;
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+.overview-text h2 span { color: var(--accent); }
+
+.overview-text p {
+  color: var(--subtle);
+  font-size: 0.95rem;
+  line-height: 1.9;
+  margin-bottom: 14px;
+}
+
+.overview-img {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  height: 480px;
+}
+.overview-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.overview-img:hover img { transform: scale(1.04); }
+.overview-img::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 2px solid rgba(255,60,0,0.2);
+  border-radius: var(--radius);
+  pointer-events: none;
+}
+
+.img-tag {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  z-index: 2;
+  background: var(--accent);
+  color: var(--white);
+  font-family: var(--fHead);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 6px;
+}
+
+/* ============================================================
+   BENEFITS GRID
+   ============================================================ */
+.benefits { background: var(--bg2); }
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.benefit-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+.benefit-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255,60,0,0.2);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+.benefit-icon {
+  width: 50px;
+  height: 50px;
+  background: rgba(255,60,0,0.1);
+  border: 1px solid rgba(255,60,0,0.2);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+}
+.benefit-card h4 {
+  font-family: var(--fHead);
+  font-size: 0.95rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+.benefit-card p {
+  color: var(--subtle);
+  font-size: 0.84rem;
+  line-height: 1.75;
+}
+
+/* ============================================================
+   WHO IT'S FOR
+   ============================================================ */
+.who-for { background: var(--bg); }
+
+.who-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+  gap: 22px;
+}
+
+.who-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px 26px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+/* Accent top bar that sweeps in on hover */
+.who-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+.who-card:hover::before { transform: scaleX(1); }
+.who-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255,60,0,0.2);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+
+.who-level {
+  display: inline-block;
+  background: rgba(255,60,0,0.1);
+  color: var(--accent);
+  font-family: var(--fHead);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 4px 14px;
+  border-radius: 50px;
+  margin-bottom: 14px;
+}
+.who-card h4 {
+  font-family: var(--fHead);
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+.who-card p {
+  color: var(--subtle);
+  font-size: 0.84rem;
+  line-height: 1.75;
+}
+
+/* ============================================================
+   CTA BANNER
+   ============================================================ */
+.cta-banner {
+  background: linear-gradient(135deg, var(--accentD) 0%, #ff5c22 100%);
+  padding: 88px 0;
+  position: relative;
+  overflow: hidden;
+}
+/* Decorative circle */
+.cta-banner::before {
+  content: '';
+  position: absolute;
+  top: -40%;
+  right: -6%;
+  width: 520px;
+  height: 520px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.cta-banner::after {
+  content: '';
+  position: absolute;
+  bottom: -50%;
+  left: -4%;
+  width: 380px;
+  height: 380px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.cta-inner {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+.cta-inner h2 {
+  font-family: var(--fHead);
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  font-weight: 900;
+  color: var(--white);
+  margin-bottom: 14px;
+  letter-spacing: -1px;
+}
+.cta-inner p {
+  color: rgba(255,255,255,0.85);
+  font-size: 1rem;
+  max-width: 500px;
+  margin: 0 auto 34px;
+  line-height: 1.75;
+}
+.cta-btns {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* White solid button (for CTA banner) */
+.btn-white {
+  background: var(--white);
+  color: var(--accent) !important;
+  border-color: var(--white);
+}
+.btn-white:hover {
+  background: transparent;
+  color: var(--white) !important;
+  transform: scale(1.05);
+  box-shadow: 0 0 32px rgba(255,255,255,0.3);
+}
+
+/* WhatsApp outline variant for banner */
+.btn-wa-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 14px 30px;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--white);
+  border: 2px solid rgba(255,255,255,0.5);
+  font-family: var(--fHead);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: var(--tr);
+  cursor: pointer;
+}
+.btn-wa-cta:hover {
+  border-color: var(--white);
+  background: rgba(255,255,255,0.1);
+  transform: scale(1.05);
+}
+
+/* ============================================================
+   PLAN PAGES  (basic-plan / standard-plan / premium-plan)
+   ============================================================ */
+
+/* Price tag displayed inside the hero */
+.hero-price-tag {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 4px;
+  margin-top: 18px;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.55s forwards;
+}
+.hero-price-tag sup {
+  font-family: var(--fHead);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+.hero-price-tag strong {
+  font-family: var(--fHead);
+  font-size: 6rem;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--white);
+}
+.hero-price-tag sub {
+  font-family: var(--fHead);
+  font-size: 1rem;
+  color: rgba(255,255,255,0.55);
+  margin-bottom: 14px;
+}
+
+/* Plan detail section */
+.plan-detail-section { background: var(--bg); }
+
+.plan-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.plan-detail-col > h2 {
+  font-family: var(--fHead);
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  font-weight: 900;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+.plan-detail-col > h2 span { color: var(--accent); }
+.plan-detail-col > p {
+  color: var(--subtle);
+  font-size: 0.95rem;
+  line-height: 1.9;
+  margin-bottom: 24px;
+}
+
+/* Includes list */
+.includes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.includes-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+.includes-list li:first-child { border-top: 1px solid var(--border); }
+.inc-dot {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  border-radius: 50%;
+  background: var(--accent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+  background-size: 12px;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-top: 2px;
+}
+.inc-text strong {
+  display: block;
+  font-family: var(--fHead);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 2px;
+}
+.inc-text span {
+  font-size: 0.8rem;
+  color: var(--subtle);
+  line-height: 1.6;
+}
+
+/* Registration / Contact section (plan pages) */
+.reg-section { background: var(--bg2); }
+
+.reg-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.reg-info h2 {
+  font-family: var(--fHead);
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  font-weight: 900;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+.reg-info h2 span { color: var(--accent); }
+.reg-info p {
+  color: var(--subtle);
+  font-size: 0.92rem;
+  line-height: 1.9;
+  margin-bottom: 28px;
+}
+
+.plan-contact-items { display: flex; flex-direction: column; gap: 16px; margin-bottom: 28px; }
+.plan-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--subtle);
+  font-size: 0.88rem;
+}
+.plan-contact-item .ci-icon {
+  width: 38px; height: 38px;
+  border-radius: 10px;
+  background: rgba(255,60,0,0.1);
+  border: 1px solid rgba(255,60,0,0.2);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+.plan-contact-item a { color: var(--subtle); transition: color 0.25s; }
+.plan-contact-item a:hover { color: var(--white); }
+
+/* ============================================================
+   TRAINER PAGES  (trainer1 / trainer2 / trainer3)
+   ============================================================ */
+
+/* Trainer hero — taller, shows the trainer */
+.trainer-page-hero {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  min-height: 560px;
+  background-size: cover;
+  background-position: center top;
+  background-attachment: scroll;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+@media (min-width: 1024px) {
+  .trainer-page-hero { background-attachment: fixed; }
+}
+.trainer-page-hero .page-hero-overlay {
+  background: linear-gradient(
+    to top,
+    rgba(15,15,15,1)   0%,
+    rgba(15,15,15,0.5) 50%,
+    rgba(15,15,15,0.1) 100%
+  );
+}
+
+/* Trainer bio section */
+.trainer-about { background: var(--bg); }
+
+.trainer-bio-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.trainer-portrait {
+  border-radius: var(--radius);
+  overflow: hidden;
+  height: 460px;
+  position: relative;
+}
+.trainer-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.6s ease;
+}
+.trainer-portrait:hover img { transform: scale(1.04); }
+.trainer-portrait::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 2px solid rgba(255,60,0,0.2);
+  border-radius: var(--radius);
+  pointer-events: none;
+}
+
+.trainer-bio-text .badge { display: inline-block; margin-bottom: 14px; }
+
+.trainer-bio-text h2 {
+  font-family: var(--fHead);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+.trainer-bio-text h2 span { color: var(--accent); }
+.trainer-title-tag {
+  display: inline-block;
+  color: var(--accent);
+  font-family: var(--fHead);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.trainer-stat-row {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin: 20px 0;
+}
+.t-stat strong {
+  display: block;
+  font-family: var(--fHead);
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--accent);
+  line-height: 1;
+}
+.t-stat span {
+  font-size: 0.72rem;
+  color: var(--subtle);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-top: 4px;
+  display: block;
+}
+
+.trainer-bio-text p {
+  color: var(--subtle);
+  font-size: 0.92rem;
+  line-height: 1.9;
+  margin-bottom: 12px;
+}
+
+/* Methodology section */
+.trainer-method { background: var(--bg2); }
+
+.method-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.method-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+.method-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255,60,0,0.2);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+.method-num {
+  font-family: var(--fHead);
+  font-size: 3rem;
+  font-weight: 900;
+  color: rgba(255,60,0,0.15);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+.method-card h4 {
+  font-family: var(--fHead);
+  font-size: 0.95rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+.method-card p {
+  color: var(--subtle);
+  font-size: 0.84rem;
+  line-height: 1.75;
+}
+
+/* Trainer contact section */
+.trainer-contact { background: var(--bg); }
+.trainer-contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 48px;
+  align-items: start;
+}
+.trainer-contact-info h2 {
+  font-family: var(--fHead);
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  font-weight: 900;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+.trainer-contact-info h2 span { color: var(--accent); }
+.trainer-contact-info p {
+  color: var(--subtle);
+  font-size: 0.92rem;
+  line-height: 1.9;
+  margin-bottom: 28px;
+}
+
+/* ============================================================
+   REVIEWS PAGE  (reviews.html)
+   ============================================================ */
+
+/* Compact hero for reviews page */
+.reviews-hero {
+  position: relative;
+  width: 100%;
+  height: 50vh;
+  min-height: 380px;
+  background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.reviews-hero .page-hero-overlay {
+  background: linear-gradient(
+    135deg,
+    rgba(15,15,15,0.92) 0%,
+    rgba(15,15,15,0.55) 100%
+  );
+}
+.reviews-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 80px 24px 0;
+  text-align: center;
+}
+.reviews-hero-content h1 {
+  font-family: var(--fHead);
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -2px;
+  margin: 14px 0;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.2s forwards;
+}
+.reviews-hero-content h1 span { color: var(--accent); }
+.reviews-hero-content p {
+  color: var(--subtle);
+  font-size: 1rem;
+  max-width: 500px;
+  margin: 0 auto;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.4s forwards;
+}
+
+/* Rating summary bar */
+.rating-summary {
+  background: var(--bg2);
+  padding: 32px 0;
+  border-bottom: 1px solid var(--border);
+}
+.rating-summary-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+.overall-score strong {
+  display: block;
+  font-family: var(--fHead);
+  font-size: 4rem;
+  font-weight: 900;
+  color: var(--white);
+  line-height: 1;
+}
+.overall-score .big-stars {
+  color: #FFD700;
+  font-size: 1.4rem;
+  letter-spacing: 3px;
+  display: block;
+  margin: 4px 0;
+}
+.overall-score span {
+  color: var(--subtle);
+  font-size: 0.82rem;
+}
+.rating-bars { display: flex; flex-direction: column; gap: 8px; }
+.rating-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: var(--subtle);
+}
+.rating-bar-row .bar-track {
+  width: 140px;
+  height: 6px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.rating-bar-row .bar-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 3px;
+}
+.rating-bar-row .bar-count { min-width: 28px; text-align: right; }
+
+/* Filter tabs */
+.filter-bar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+.filter-btn {
+  padding: 8px 20px;
+  border-radius: 50px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--subtle);
+  font-family: var(--fHead);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: var(--tr);
+}
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--white);
+}
+
+/* Full reviews grid */
+.reviews-full-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+/* Full review card */
+.review-card-full {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 30px;
+  position: relative;
+  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+.review-card-full:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255,60,0,0.18);
+  box-shadow: 0 20px 48px rgba(0,0,0,0.35);
+}
+.review-card-full::before {
+  content: '"';
+  position: absolute;
+  top: 10px; right: 20px;
+  font-size: 6rem;
+  color: rgba(255,60,0,0.07);
+  font-family: var(--fHead);
+  font-weight: 900;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.review-top {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 16px;
+}
+.review-top img {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--accent);
+  flex-shrink: 0;
+}
+.review-top-info strong {
+  display: block;
+  font-family: var(--fHead);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.review-top-info .member-since {
+  font-size: 0.76rem;
+  color: var(--subtle);
+}
+
+.review-stars { color: #FFD700; font-size: 0.9rem; letter-spacing: 2px; margin-bottom: 12px; }
+
+.review-body-text {
+  color: var(--subtle);
+  font-size: 0.87rem;
+  line-height: 1.85;
+  font-style: italic;
+  margin-bottom: 16px;
+}
+
+.review-tag-pill {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 50px;
+  background: rgba(255,60,0,0.1);
+  border: 1px solid rgba(255,60,0,0.2);
+  color: var(--accent);
+  font-family: var(--fHead);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+/* ============================================================
+   RESPONSIVE — program pages
+   ============================================================ */
+@media (max-width: 1024px) {
+  .overview-grid         { gap: 40px; }
+  .overview-img          { height: 380px; }
+  .trainer-bio-grid      { gap: 40px; }
+  .trainer-portrait      { height: 380px; }
+  .plan-detail-grid      { gap: 40px; }
+  .reg-grid              { grid-template-columns: 1fr; }
+  .trainer-contact-grid  { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .overview-grid        { grid-template-columns: 1fr; }
+  .overview-img         { height: 280px; order: -1; }
+  .page-hero            { height: 60vh; min-height: 420px; }
+  .page-hero h1         { letter-spacing: -1px; }
+  .trainer-page-hero    { height: 65vh; min-height: 460px; }
+  .cta-banner           { padding: 66px 0; }
+  .stats-bar-inner      { gap: 28px; }
+  .plan-detail-grid     { grid-template-columns: 1fr; }
+  .trainer-bio-grid     { grid-template-columns: 1fr; }
+  .trainer-portrait     { height: 320px; order: -1; }
+  .reviews-full-grid    { grid-template-columns: 1fr; }
+
+  /* WhatsApp button — full width so long text never overflows */
+  .btn-wa {
+    width: 100%;
+    max-width: 100%;
+    justify-content: center;
+    white-space: normal;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  /* CTA banner buttons — stack vertically and fill width */
+  .cta-btns {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 380px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .cta-btns .btn,
+  .cta-btns .btn-wa-cta,
+  .cta-btns .btn-white {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    white-space: normal;
+    box-sizing: border-box;
+  }
+
+  /* Plan / trainer contact section — button full width */
+  .reg-info .btn,
+  .trainer-contact-info .btn {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-hero            { height: 55vh; min-height: 370px; }
+  .benefits-grid        { grid-template-columns: 1fr; }
+  .who-grid             { grid-template-columns: 1fr; }
+  .cta-banner           { padding: 52px 0; }
+  .hero-price-tag strong { font-size: 4rem; }
+  .reviews-full-grid    { grid-template-columns: 1fr; }
+  .rating-summary-inner { gap: 28px; }
+  .rating-bar-row .bar-track { width: 100px; }
+
+  /* Extra safety on very small screens */
+  .btn-wa,
+  .btn-wa-cta {
+    width: 100%;
+    max-width: 100%;
+    justify-content: center;
+    white-space: normal;
+    text-align: center;
+    box-sizing: border-box;
+  }
+  .cta-btns {
+    max-width: 100%;
+  }
+}
